@@ -1,0 +1,9 @@
+.interaction p {
+  margin: 0;
+  padding: 12px 16px;
+  border: 1px solid var(--copper-dark);
+  border-left: 4px solid var(--red);
+  background: var(--panel-2);
+  color: var(--cream);
+  font-weight: 600;
+}
